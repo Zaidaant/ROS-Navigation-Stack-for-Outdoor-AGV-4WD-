@@ -1,0 +1,4 @@
+<launch>
+    <node name="reruntuhan" pkg="my_algorithm" type="reruntuhan.py" output="screen"/>
+</launch>
+

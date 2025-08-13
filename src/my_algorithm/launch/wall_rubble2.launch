@@ -1,0 +1,4 @@
+<launch>
+    <node name="wall_and_rubble_detection2" pkg="my_algorithm" type="wall_and_rubble_detection2.py" output="screen"/>
+</launch>
+

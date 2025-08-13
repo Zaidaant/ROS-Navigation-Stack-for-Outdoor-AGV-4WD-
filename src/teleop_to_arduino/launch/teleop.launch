@@ -1,0 +1,8 @@
+<launch>
+    <!-- Node for teleop keyboard -->
+    <node pkg="teleop_twist_keyboard" type="teleop_twist_keyboard.py" name="teleop_twist_keyboard" output="screen"/>
+    
+    <!-- Node for cmd_vel_to_serial -->
+    <node pkg="teleop_to_arduino" type="cmd_vel_to_serial.py" name="cmd_vel_to_serial" output="screen"/>
+</launch>
+

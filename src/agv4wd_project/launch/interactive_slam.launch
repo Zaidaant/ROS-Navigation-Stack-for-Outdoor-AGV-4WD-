@@ -1,0 +1,14 @@
+<launch>
+  <include file="$(find agv4wd_project)/launch/slam.launch">
+     <arg name="rviz" value="false"/>
+  </include>
+
+  <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen">
+    <rosparam file="$(find agv4wd_project)/config/costmap_common_params.yaml" command="load" ns="global_costmap" />
+    <rosparam file="$(find agv4wd_project)/config/costmap_common_params.yaml" command="load" ns="local_costmap" />
+    <rosparam file="$(find agv4wd_project)/config/local_costmap_params.yaml" command="load" />
+    <rosparam file="$(find agv4wd_project)/config/global_costmap_params.yaml" command="load" />
+    <rosparam file="$(find agv4wd_project)/config/base_local_planner_params.yaml" command="load" />
+  </node>
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find agv4wd_project)/rviz/slam.rviz" required="true" />
+</launch>

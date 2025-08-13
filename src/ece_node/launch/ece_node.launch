@@ -1,0 +1,4 @@
+<launch>
+    <node name="ece_node" pkg="ece_node" type="ece_algorithm.py" output="screen"/>
+</launch>
+

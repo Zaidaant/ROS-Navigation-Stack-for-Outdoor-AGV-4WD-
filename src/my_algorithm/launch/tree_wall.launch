@@ -1,0 +1,4 @@
+<launch>
+  <node pkg="my_algorithm" type="tree_wall.py" name="tree_wall_node" output="screen"/>
+</launch>
+

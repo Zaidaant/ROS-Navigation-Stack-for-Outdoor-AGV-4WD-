@@ -1,0 +1,16 @@
+# Build and development folders
+build/
+devel/
+install/
+
+# Log files
+*.log
+
+# Catkin tools
+.catkin_tools/
+.catkin_workspace
+
+# Other common files
+*.swp
+*~
+*.pyc

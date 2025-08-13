@@ -1,0 +1,10 @@
+<launch>
+  <param name="robot_description" textfile="$(find agv4wd_project)/urdf/robot.urdf"/>
+
+  <node name="joint_state_publisher_gui" pkg="joint_state_publisher_gui" type="joint_state_publisher_gui" />
+
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+  
+  <include file="$(find rplidar_ros)/launch/rplidar_a1.launch" />
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find agv4wd_project)/rviz/display.rviz" required="true" />
+</launch>

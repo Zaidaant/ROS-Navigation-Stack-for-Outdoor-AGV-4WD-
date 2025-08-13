@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="ransac_filter" type="ransac_filter.py" name="ransac_filter" output="screen" />
+</launch>
